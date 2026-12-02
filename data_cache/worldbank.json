@@ -1,6 +1,6 @@
 {
 "ARG": {
-"fetched": "2026-11-25",
+"fetched": "2026-12-02",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -68,7 +68,7 @@
 ]
 },
 "AUS": {
-"fetched": "2026-11-25",
+"fetched": "2026-12-02",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -143,7 +143,7 @@
 ]
 },
 "BRA": {
-"fetched": "2026-11-25",
+"fetched": "2026-12-02",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -218,7 +218,7 @@
 ]
 },
 "CHN": {
-"fetched": "2026-11-25",
+"fetched": "2026-12-02",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -354,7 +354,7 @@
 ]
 },
 "IDN": {
-"fetched": "2026-11-25",
+"fetched": "2026-12-02",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -422,7 +422,7 @@
 ]
 },
 "IND": {
-"fetched": "2026-11-25",
+"fetched": "2026-12-02",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -490,7 +490,7 @@
 ]
 },
 "JPN": {
-"fetched": "2026-11-25",
+"fetched": "2026-12-02",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -558,7 +558,7 @@
 ]
 },
 "KOR": {
-"fetched": "2026-11-25",
+"fetched": "2026-12-02",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -633,7 +633,7 @@
 ]
 },
 "MEX": {
-"fetched": "2026-11-25",
+"fetched": "2026-12-02",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -708,7 +708,7 @@
 ]
 },
 "NGA": {
-"fetched": "2026-11-25",
+"fetched": "2026-12-02",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -762,7 +762,7 @@
 ]
 },
 "NOR": {
-"fetched": "2026-11-25",
+"fetched": "2026-12-02",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -830,7 +830,7 @@
 ]
 },
 "SAU": {
-"fetched": "2026-11-25",
+"fetched": "2026-12-02",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -898,7 +898,7 @@
 ]
 },
 "TUR": {
-"fetched": "2026-11-25",
+"fetched": "2026-12-02",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
