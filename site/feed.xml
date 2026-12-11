@@ -6,6 +6,20 @@
   <description>A daily economics explainer and country spotlight, each a 10-minute read.</description>
   <language>en-gb</language>
   <item>
+    <title>The Explainer: The yield curve and why inversions worry markets</title>
+    <link>https://andrewdr14.github.io/econ-dashboard/#learn/explainers/the-yield-curve</link>
+    <guid isPermaLink="false">explainers-the-yield-curve-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+    <description>A simple line linking short-term and long-term interest rates has an uncanny record of warning about recessions. Then came 2022-24, when it sounded the alarm and the US economy kept growing.</description>
+  </item>
+  <item>
+    <title>Country Spotlight: Brazil: the farm to the world with a fragile wallet</title>
+    <link>https://andrewdr14.github.io/econ-dashboard/#learn/spotlights/brazil</link>
+    <guid isPermaLink="false">spotlights-brazil-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+    <description>Brazil feeds much of the planet and sits on vast reserves of oil and iron ore, yet it has struggled for decades with inflation, high interest rates and deep inequality.</description>
+  </item>
+  <item>
     <title>The Explainer: How central banks set interest rates</title>
     <link>https://andrewdr14.github.io/econ-dashboard/#learn/explainers/how-central-banks-set-rates</link>
     <guid isPermaLink="false">explainers-how-central-banks-set-rates-2026-12-10</guid>
@@ -410,20 +424,6 @@
     <guid isPermaLink="false">spotlights-india-2026-11-12</guid>
     <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
     <description>The world&#x27;s most populous country is also its fastest-growing large economy. The question is whether that growth can create enough good jobs for hundreds of millions of young people.</description>
-  </item>
-  <item>
-    <title>The Explainer: GDP: what it counts and what it misses</title>
-    <link>https://andrewdr14.github.io/econ-dashboard/#learn/explainers/what-gdp-counts</link>
-    <guid isPermaLink="false">explainers-what-gdp-counts-2026-11-11</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <description>Gross domestic product is the most quoted number in economics. It is brilliant at what it was built to do, and silent on much of what makes life worth living.</description>
-  </item>
-  <item>
-    <title>Country Spotlight: Japan: the economy that lived the future first</title>
-    <link>https://andrewdr14.github.io/econ-dashboard/#learn/spotlights/japan</link>
-    <guid isPermaLink="false">spotlights-japan-2026-11-11</guid>
-    <pubDate>Wed, 11 Nov 2026 06:00:00 +0000</pubDate>
-    <description>Deflation, a shrinking population and enormous public debt were once seen as Japan&#x27;s peculiar problems. Increasingly, they look like a preview of what other rich countries face.</description>
   </item>
 </channel>
 </rss>
