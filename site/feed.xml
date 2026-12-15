@@ -6,6 +6,20 @@
   <description>A daily economics explainer and country spotlight, each a 10-minute read.</description>
   <language>en-gb</language>
   <item>
+    <title>The Explainer: Comparative advantage and the case for trade</title>
+    <link>https://andrewdr14.github.io/econ-dashboard/#learn/explainers/comparative-advantage</link>
+    <guid isPermaLink="false">explainers-comparative-advantage-2026-12-15</guid>
+    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+    <description>Why two countries can both gain from trade even when one is better at everything, and why the people who lose out are real all the same.</description>
+  </item>
+  <item>
+    <title>Country Spotlight: China: the great factory searches for a new engine</title>
+    <link>https://andrewdr14.github.io/econ-dashboard/#learn/spotlights/china</link>
+    <guid isPermaLink="false">spotlights-china-2026-12-15</guid>
+    <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+    <description>Four decades of breakneck, investment-led growth made China a manufacturing superpower. Now a property bust, an ageing population and trade friction are forcing a rethink.</description>
+  </item>
+  <item>
     <title>The Explainer: Neoliberalism: ideas, history and critiques</title>
     <link>https://andrewdr14.github.io/econ-dashboard/#learn/explainers/neoliberalism</link>
     <guid isPermaLink="false">explainers-neoliberalism-2026-12-14</guid>
@@ -410,20 +424,6 @@
     <guid isPermaLink="false">spotlights-south-korea-2026-11-16</guid>
     <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
     <description>In two generations, South Korea went from war-torn poverty to chip superpower. Now it faces the lowest birth rate on earth and a tightening squeeze between America and China.</description>
-  </item>
-  <item>
-    <title>The Explainer: Monetarism and Milton Friedman</title>
-    <link>https://andrewdr14.github.io/econ-dashboard/#learn/explainers/monetarism-and-friedman</link>
-    <guid isPermaLink="false">explainers-monetarism-and-friedman-2026-11-15</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <description>Milton Friedman convinced a generation that money matters and that inflation is a choice. His ideas tamed the 1970s, then hit trouble in practice. What survives today?</description>
-  </item>
-  <item>
-    <title>Country Spotlight: Nigeria: Africa&#x27;s giant takes the hard medicine</title>
-    <link>https://andrewdr14.github.io/econ-dashboard/#learn/spotlights/nigeria</link>
-    <guid isPermaLink="false">spotlights-nigeria-2026-11-15</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0000</pubDate>
-    <description>Africa&#x27;s most populous nation is living through painful reforms to its currency and fuel prices. The bet is that short-term pain will unlock the potential of a young, entrepreneurial population.</description>
   </item>
 </channel>
 </rss>
