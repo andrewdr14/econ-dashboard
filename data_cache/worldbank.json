@@ -1,6 +1,6 @@
 {
 "ARG": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-16",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -68,7 +68,7 @@
 ]
 },
 "AUS": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-16",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -143,7 +143,7 @@
 ]
 },
 "BRA": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-16",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -195,13 +195,6 @@
 "year": "2025"
 },
 {
-"code": "NE.IMP.GNFS.ZS",
-"format": "pct_gdp",
-"label": "Imports",
-"value": 17.4707593653367,
-"year": "2025"
-},
-{
 "code": "BN.CAB.XOKA.GD.ZS",
 "format": "pct_gdp",
 "label": "Current account",
@@ -218,27 +211,13 @@
 ]
 },
 "CHN": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-16",
 "values": [
-{
-"code": "NY.GDP.MKTP.CD",
-"format": "usd_bn",
-"label": "GDP",
-"value": 19498039388042.6,
-"year": "2025"
-},
 {
 "code": "NY.GDP.PCAP.CD",
 "format": "usd",
 "label": "GDP per person",
 "value": 13861.970224368,
-"year": "2025"
-},
-{
-"code": "NY.GDP.MKTP.KD.ZG",
-"format": "pct",
-"label": "Real GDP growth",
-"value": 4.95994886240992,
 "year": "2025"
 },
 {
@@ -354,7 +333,7 @@
 ]
 },
 "IDN": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-16",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -422,7 +401,7 @@
 ]
 },
 "IND": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-16",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -467,20 +446,6 @@
 "year": "2025"
 },
 {
-"code": "NE.EXP.GNFS.ZS",
-"format": "pct_gdp",
-"label": "Exports",
-"value": 22.2630410669804,
-"year": "2025"
-},
-{
-"code": "NE.IMP.GNFS.ZS",
-"format": "pct_gdp",
-"label": "Imports",
-"value": 24.0051596190103,
-"year": "2025"
-},
-{
 "code": "BN.CAB.XOKA.GD.ZS",
 "format": "pct_gdp",
 "label": "Current account",
@@ -490,7 +455,7 @@
 ]
 },
 "JPN": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-16",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -542,13 +507,6 @@
 "year": "2024"
 },
 {
-"code": "NE.IMP.GNFS.ZS",
-"format": "pct_gdp",
-"label": "Imports",
-"value": 22.8730294879112,
-"year": "2024"
-},
-{
 "code": "BN.CAB.XOKA.GD.ZS",
 "format": "pct_gdp",
 "label": "Current account",
@@ -558,7 +516,7 @@
 ]
 },
 "KOR": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-16",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -610,13 +568,6 @@
 "year": "2025"
 },
 {
-"code": "NE.IMP.GNFS.ZS",
-"format": "pct_gdp",
-"label": "Imports",
-"value": 40.5985621226499,
-"year": "2025"
-},
-{
 "code": "BN.CAB.XOKA.GD.ZS",
 "format": "pct_gdp",
 "label": "Current account",
@@ -633,7 +584,7 @@
 ]
 },
 "MEX": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-16",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -708,7 +659,7 @@
 ]
 },
 "NGA": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-16",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -751,18 +702,11 @@
 "label": "Population",
 "value": 237527782,
 "year": "2025"
-},
-{
-"code": "BN.CAB.XOKA.GD.ZS",
-"format": "pct_gdp",
-"label": "Current account",
-"value": 4.82784315736378,
-"year": "2025"
 }
 ]
 },
 "NOR": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-16",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -807,13 +751,6 @@
 "year": "2025"
 },
 {
-"code": "NE.EXP.GNFS.ZS",
-"format": "pct_gdp",
-"label": "Exports",
-"value": 45.3729560131418,
-"year": "2025"
-},
-{
 "code": "NE.IMP.GNFS.ZS",
 "format": "pct_gdp",
 "label": "Imports",
@@ -830,7 +767,7 @@
 ]
 },
 "SAU": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-16",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
@@ -875,30 +812,16 @@
 "year": "2025"
 },
 {
-"code": "NE.EXP.GNFS.ZS",
-"format": "pct_gdp",
-"label": "Exports",
-"value": 29.7448740074211,
-"year": "2025"
-},
-{
 "code": "NE.IMP.GNFS.ZS",
 "format": "pct_gdp",
 "label": "Imports",
 "value": 28.1733498505598,
 "year": "2025"
-},
-{
-"code": "BN.CAB.XOKA.GD.ZS",
-"format": "pct_gdp",
-"label": "Current account",
-"value": -2.56365940191401,
-"year": "2025"
 }
 ]
 },
 "TUR": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-16",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
