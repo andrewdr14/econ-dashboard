@@ -6,6 +6,20 @@
   <description>A daily economics explainer and country spotlight, each a 10-minute read.</description>
   <language>en-gb</language>
   <item>
+    <title>The Explainer: Government debt and deficits: when does debt become a problem?</title>
+    <link>https://andrewdr14.github.io/econ-dashboard/#learn/explainers/debt-and-deficits</link>
+    <guid isPermaLink="false">explainers-debt-and-deficits-2026-12-17</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <description>Japan owes more than twice its annual output and borrows cheaply; Greece owed less and lost market access. The difference lies in arithmetic, currency and trust.</description>
+  </item>
+  <item>
+    <title>Country Spotlight: Norway: how to get rich from oil without spending it</title>
+    <link>https://andrewdr14.github.io/econ-dashboard/#learn/spotlights/norway</link>
+    <guid isPermaLink="false">spotlights-norway-2026-12-17</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <description>Norway struck oil in 1969 and chose to save rather than splurge. Its giant sovereign wealth fund is the envy of the world, but the hardest choices may still lie ahead.</description>
+  </item>
+  <item>
     <title>The Explainer: Reading the labour market: unemployment, participation and the Phillips curve</title>
     <link>https://andrewdr14.github.io/econ-dashboard/#learn/explainers/the-labour-market</link>
     <guid isPermaLink="false">explainers-the-labour-market-2026-12-16</guid>
@@ -410,20 +424,6 @@
     <guid isPermaLink="false">spotlights-mexico-2026-11-18</guid>
     <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
     <description>Mexico has wired itself into the US economy more tightly than any other country. That brings factories, jobs and remittances, and an uncomfortable dependence on Washington.</description>
-  </item>
-  <item>
-    <title>The Explainer: Comparative advantage and the case for trade</title>
-    <link>https://andrewdr14.github.io/econ-dashboard/#learn/explainers/comparative-advantage</link>
-    <guid isPermaLink="false">explainers-comparative-advantage-2026-11-17</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <description>Why two countries can both gain from trade even when one is better at everything, and why the people who lose out are real all the same.</description>
-  </item>
-  <item>
-    <title>Country Spotlight: China: the great factory searches for a new engine</title>
-    <link>https://andrewdr14.github.io/econ-dashboard/#learn/spotlights/china</link>
-    <guid isPermaLink="false">spotlights-china-2026-11-17</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
-    <description>Four decades of breakneck, investment-led growth made China a manufacturing superpower. Now a property bust, an ageing population and trade friction are forcing a rethink.</description>
   </item>
 </channel>
 </rss>
