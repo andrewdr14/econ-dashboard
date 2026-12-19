@@ -6,6 +6,20 @@
   <description>A daily economics explainer and country spotlight, each a 10-minute read.</description>
   <language>en-gb</language>
   <item>
+    <title>The Explainer: Quantitative easing explained</title>
+    <link>https://andrewdr14.github.io/econ-dashboard/#learn/explainers/quantitative-easing</link>
+    <guid isPermaLink="false">explainers-quantitative-easing-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    <description>When interest rates hit zero, central banks started buying bonds by the hundreds of billions. What did that actually do, who gained, and what happens now it is being unwound?</description>
+  </item>
+  <item>
+    <title>Country Spotlight: Turkey: a dynamic economy on a monetary rollercoaster</title>
+    <link>https://andrewdr14.github.io/econ-dashboard/#learn/spotlights/turkey</link>
+    <guid isPermaLink="false">spotlights-turkey-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    <description>Turkey has factories that supply Europe, beaches that draw tens of millions of visitors and a strategic location few can match. Its experiment with unorthodox monetary policy shows how fast inflation can spiral.</description>
+  </item>
+  <item>
     <title>The Explainer: What moves exchange rates</title>
     <link>https://andrewdr14.github.io/econ-dashboard/#learn/explainers/exchange-rates</link>
     <guid isPermaLink="false">explainers-exchange-rates-2026-12-18</guid>
@@ -410,20 +424,6 @@
     <guid isPermaLink="false">spotlights-australia-2026-11-20</guid>
     <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
     <description>Australia dug its way to prosperity, selling iron ore and coal to Asia and going almost three decades without a recession. Housing costs, China and the energy transition now test its luck.</description>
-  </item>
-  <item>
-    <title>The Explainer: Government debt and deficits: when does debt become a problem?</title>
-    <link>https://andrewdr14.github.io/econ-dashboard/#learn/explainers/debt-and-deficits</link>
-    <guid isPermaLink="false">explainers-debt-and-deficits-2026-11-19</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <description>Japan owes more than twice its annual output and borrows cheaply; Greece owed less and lost market access. The difference lies in arithmetic, currency and trust.</description>
-  </item>
-  <item>
-    <title>Country Spotlight: Norway: how to get rich from oil without spending it</title>
-    <link>https://andrewdr14.github.io/econ-dashboard/#learn/spotlights/norway</link>
-    <guid isPermaLink="false">spotlights-norway-2026-11-19</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
-    <description>Norway struck oil in 1969 and chose to save rather than splurge. Its giant sovereign wealth fund is the envy of the world, but the hardest choices may still lie ahead.</description>
   </item>
 </channel>
 </rss>
