@@ -6,6 +6,20 @@
   <description>A daily economics explainer and country spotlight, each a 10-minute read.</description>
   <language>en-gb</language>
   <item>
+    <title>The Explainer: How inflation is measured</title>
+    <link>https://andrewdr14.github.io/econ-dashboard/#learn/explainers/how-inflation-is-measured</link>
+    <guid isPermaLink="false">explainers-how-inflation-is-measured-2026-12-22</guid>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+    <description>Behind every headline inflation figure sits a basket of hundreds of items, thousands of price checks and a surprising number of judgement calls. Here is how it works.</description>
+  </item>
+  <item>
+    <title>Country Spotlight: Germany: the workshop of Europe at a crossroads</title>
+    <link>https://andrewdr14.github.io/econ-dashboard/#learn/spotlights/germany</link>
+    <guid isPermaLink="false">spotlights-germany-2026-12-22</guid>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+    <description>Europe&#x27;s largest economy built its prosperity on cars, machines and cheap energy. Now all three pillars are being tested at once.</description>
+  </item>
+  <item>
     <title>The Explainer: Productivity: why it matters most in the long run</title>
     <link>https://andrewdr14.github.io/econ-dashboard/#learn/explainers/productivity</link>
     <guid isPermaLink="false">explainers-productivity-2026-12-21</guid>
@@ -410,20 +424,6 @@
     <guid isPermaLink="false">spotlights-argentina-2026-11-23</guid>
     <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
     <description>Once among the richest countries on earth, Argentina became a byword for default and inflation. Javier Milei&#x27;s radical experiment is the latest attempt to escape that history.</description>
-  </item>
-  <item>
-    <title>The Explainer: Modern Monetary Theory: claims and critiques</title>
-    <link>https://andrewdr14.github.io/econ-dashboard/#learn/explainers/modern-monetary-theory</link>
-    <guid isPermaLink="false">explainers-modern-monetary-theory-2026-11-22</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <description>MMT says governments that issue their own currency face an inflation limit, not a money limit. Its supporters call it realism; its critics call it a recipe for trouble.</description>
-  </item>
-  <item>
-    <title>Country Spotlight: Indonesia: the archipelago that wants to make, not just mine</title>
-    <link>https://andrewdr14.github.io/econ-dashboard/#learn/spotlights/indonesia</link>
-    <guid isPermaLink="false">spotlights-indonesia-2026-11-22</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-    <description>The world&#x27;s fourth most populous country grows steadily on domestic spending and natural resources. Its bold bet on processing nickel at home is reshaping global battery supply chains.</description>
   </item>
 </channel>
 </rss>
