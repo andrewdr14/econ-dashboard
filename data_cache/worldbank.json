@@ -265,27 +265,27 @@
 ]
 },
 "DEU": {
-"fetched": "2026-12-15",
+"fetched": "2026-12-22",
 "values": [
 {
 "code": "NY.GDP.MKTP.CD",
 "format": "usd_bn",
 "label": "GDP",
-"value": 5050922925047.05,
+"value": 5118495916654.89,
 "year": "2025"
 },
 {
 "code": "NY.GDP.PCAP.CD",
 "format": "usd",
 "label": "GDP per person",
-"value": 60496.4350820414,
+"value": 61283.111169914,
 "year": "2025"
 },
 {
 "code": "NY.GDP.MKTP.KD.ZG",
 "format": "pct",
 "label": "Real GDP growth",
-"value": 0.239578342117881,
+"value": 0.228942151650855,
 "year": "2025"
 },
 {
@@ -306,28 +306,28 @@
 "code": "SP.POP.TOTL",
 "format": "people_m",
 "label": "Population",
-"value": 83491249,
+"value": 83522129,
 "year": "2025"
 },
 {
 "code": "NE.EXP.GNFS.ZS",
 "format": "pct_gdp",
 "label": "Exports",
-"value": 40.4347738545071,
+"value": 40.0904914442646,
 "year": "2025"
 },
 {
 "code": "NE.IMP.GNFS.ZS",
 "format": "pct_gdp",
 "label": "Imports",
-"value": 38.0780373654056,
+"value": 37.8757580507361,
 "year": "2025"
 },
 {
 "code": "BN.CAB.XOKA.GD.ZS",
 "format": "pct_gdp",
 "label": "Current account",
-"value": 4.44736378284623,
+"value": 4.38865089521894,
 "year": "2025"
 }
 ]
